@@ -19,4 +19,4 @@ A simple JavaScript quiz game that runs in the browser console.
 Arrays, objects, loops, conditionals, functions, string methods, prompt/alert.
 
 ## Author
-Neha Kumari – B.Tech, Section D, KR Mangalam University# Prompt-Quizzer-1
+Disha Sharma – B.Tech, Section D, KR Mangalam University# Prompt-Quizzer-1
